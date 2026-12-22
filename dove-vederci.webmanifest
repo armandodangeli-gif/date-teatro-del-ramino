@@ -8,12 +8,12 @@
   "theme_color": "#151313",
   "icons": [
     {
-      "src": "dove-vederci-icon.png",
+      "src": "dove-vederci-logo-ufficiale-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "dove-vederci-icon512.png",
+      "src": "dove-vederci-logo-ufficiale-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
