@@ -1,1 +1,23 @@
-{"name":"Dove vederci – Teatro del Ramino","short_name":"Dove vederci","start_url":"./dove-vederci.html","scope":"./","display":"standalone","background_color":"#f5f0e9","theme_color":"#151313","icons":[{"src":"dove-vederci-icon.png","sizes":"192x192","type":"image/png"},{"src":"dove-vederci-icon512.png","sizes":"512x512","type":"image/png"}]}
+{
+  "name": "Dove vederci – Teatro del Ramino",
+  "short_name": "Dove vederci",
+  "start_url": "./dove-vederci.html",
+  "scope": "./dove-vederci.html",
+  "display": "standalone",
+  "background_color": "#f5f0e9",
+  "theme_color": "#151313",
+  "icons": [
+    {
+      "src": "dove-vederci-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "dove-vederci-icon512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "id": "./dove-vederci.html",
+  "description": "Date, video e spettacoli del Teatro del Ramino APS."
+}
